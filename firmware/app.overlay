@@ -1,0 +1,21 @@
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ */
+/ {
+	aliases {
+		dmic0 = &dmic_dev;
+	};
+
+	msm261d3526hicpm-c-en {
+		regulator-boot-on;
+	};
+};
+
+dmic_dev: &pdm0 {
+	status = "okay";
+};
+
+&board_cdc_acm_uart {
+    tx-fifo-size = <4096>;
+    hw-flow-control;
+};
