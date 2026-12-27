@@ -1,7 +1,7 @@
 # Audio Analyzer
 
 A real-time embedded audio spectrum analyzer using Zephyr RTOS, CMSIS-DSP, and PyQtGraph on the Seeed XIAO nRF52840 Sense.
-
+https://github.com/user-attachments/assets/a268a81c-7d0f-452a-a414-e4ef160e28ce
 
 ## Architecture
 
