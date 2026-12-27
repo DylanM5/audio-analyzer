@@ -1,16 +1,14 @@
 #include "microphone.h"
+#include "config.h"
 #include <errno.h>
 #include <zephyr/audio/dmic.h>
 #include <zephyr/kernel.h>
 #include <zephyr/logging/log.h>
 
-#define SAMPLE_RATE 16000
-#define SAMPLE_BIT_WIDTH 16
-#define SAMPLES_PER_BLOCK 512
 #define PDM_CTL_IDX 0
 #define BYTES_PER_SAMPLE (SAMPLE_BIT_WIDTH / 8)
 #define BLOCK_SIZE (SAMPLES_PER_BLOCK * BYTES_PER_SAMPLE)
-#define BLOCK_COUNT 4
+#define BLOCK_COUNT 8
 #define SLAB_ALIGN 4
 #define READ_TIMEOUT 1000
 

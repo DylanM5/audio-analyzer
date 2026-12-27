@@ -1,0 +1,11 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#define SAMPLE_RATE 16000
+#define SAMPLE_BIT_WIDTH 16
+#define SAMPLES_PER_BLOCK 512
+#define MSGQ_SZ 4
+#define FFT_SIZE SAMPLES_PER_BLOCK
+#define FFT_BIN_COUNT (FFT_SIZE / 2 + 1)
+
+#endif

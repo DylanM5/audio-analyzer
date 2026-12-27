@@ -8,4 +8,5 @@ project(audio_analyzer)
 target_sources(app PRIVATE
     src/main.c
     src/microphone.c
+    src/analysis.c
 )
